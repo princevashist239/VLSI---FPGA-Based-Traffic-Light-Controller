@@ -1,0 +1,9 @@
+# Simulation and Synthesis files
+*.vcd
+*.jou
+*.log
+*.pb
+*.wdb
+/build/
+/simulation/
+.Xil/

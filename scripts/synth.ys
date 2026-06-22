@@ -1,0 +1,5 @@
+read_verilog rtl/clk_en.v rtl/debounce_sync.v rtl/timer.v rtl/traffic_fsm.v rtl/top.v
+hierarchy -top top
+synth_xilinx -flatten -top top
+stat
+write_json build/traffic.json
